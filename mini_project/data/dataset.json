@@ -1,0 +1,1202 @@
+[
+  {
+    "internship_id": "INT001",
+    "company": "Paytm",
+    "role": "Data Science Intern",
+    "skills_required": "Python; Statistics; Pandas",
+    "mode": "Hybrid",
+    "city": "Delhi",
+    "stipend": 12000,
+    "deadline": "2026-10-20"
+  },
+  {
+    "internship_id": "INT002",
+    "company": "Uniphore",
+    "role": "Embedded Systems Intern",
+    "skills_required": "C; C++; Microcontrollers",
+    "mode": "Onsite",
+    "city": "Ahmedabad",
+    "stipend": 11000,
+    "deadline": "2026-11-06"
+  },
+  {
+    "internship_id": "INT003",
+    "company": "Oracle India",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; Scikit-learn; Pandas",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 15000,
+    "deadline": "2026-11-23"
+  },
+  {
+    "internship_id": "INT004",
+    "company": "Wipro",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; Wireframing; Prototyping",
+    "mode": "Hybrid",
+    "city": "Kochi",
+    "stipend": 14000,
+    "deadline": "2026-12-10"
+  },
+  {
+    "internship_id": "INT005",
+    "company": "Zomato",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; NLP; Machine Learning",
+    "mode": "Onsite",
+    "city": "Mysuru",
+    "stipend": 18000,
+    "deadline": "2026-12-27"
+  },
+  {
+    "internship_id": "INT006",
+    "company": "KPMG India",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; User Research; UI Design",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 16000,
+    "deadline": "2027-01-13"
+  },
+  {
+    "internship_id": "INT007",
+    "company": "Persistent Systems",
+    "role": "Data Analyst Intern",
+    "skills_required": "Python; Pandas; NumPy; Matplotlib",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 18000,
+    "deadline": "2027-01-30"
+  },
+  {
+    "internship_id": "INT008",
+    "company": "Accenture India",
+    "role": "QA Automation Intern",
+    "skills_required": "Python; Selenium; PyTest",
+    "mode": "Hybrid",
+    "city": "Chennai",
+    "stipend": 19000,
+    "deadline": "2027-02-16"
+  },
+  {
+    "internship_id": "INT009",
+    "company": "Kissflow",
+    "role": "Backend Developer Intern",
+    "skills_required": "Node.js; Express; SQL",
+    "mode": "Onsite",
+    "city": "Delhi",
+    "stipend": 20000,
+    "deadline": "2026-10-06"
+  },
+  {
+    "internship_id": "INT010",
+    "company": "Amazon India",
+    "role": "QA Automation Intern",
+    "skills_required": "Python; Selenium; PyTest",
+    "mode": "Remote",
+    "city": "Ahmedabad",
+    "stipend": 22000,
+    "deadline": "2026-10-23"
+  },
+  {
+    "internship_id": "INT011",
+    "company": "Freshworks",
+    "role": "Backend Developer Intern",
+    "skills_required": "Python; Django; REST APIs",
+    "mode": "Hybrid",
+    "city": "Bengaluru",
+    "stipend": 23000,
+    "deadline": "2026-11-09"
+  },
+  {
+    "internship_id": "INT012",
+    "company": "Razorpay",
+    "role": "Mobile App Developer Intern",
+    "skills_required": "Flutter; Dart; Firebase",
+    "mode": "Onsite",
+    "city": "Kochi",
+    "stipend": 25000,
+    "deadline": "2026-11-26"
+  },
+  {
+    "internship_id": "INT013",
+    "company": "CaratLane",
+    "role": "Frontend Developer Intern",
+    "skills_required": "JavaScript; Responsive Design; Git",
+    "mode": "Remote",
+    "city": "Mysuru",
+    "stipend": 0,
+    "deadline": "2026-12-13"
+  },
+  {
+    "internship_id": "INT014",
+    "company": "Samsung R&D India",
+    "role": "DevOps Intern",
+    "skills_required": "Docker; Kubernetes; Python",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 27000,
+    "deadline": "2026-12-30"
+  },
+  {
+    "internship_id": "INT015",
+    "company": "Tech Mahindra",
+    "role": "Frontend Developer Intern",
+    "skills_required": "JavaScript; Responsive Design; Git",
+    "mode": "Hybrid",
+    "city": "Noida",
+    "stipend": 29000,
+    "deadline": "2027-01-16"
+  },
+  {
+    "internship_id": "INT016",
+    "company": "Meesho",
+    "role": "DevOps Intern",
+    "skills_required": "Docker; Kubernetes; Python",
+    "mode": "Onsite",
+    "city": "Chennai",
+    "stipend": 30000,
+    "deadline": "2027-02-02"
+  },
+  {
+    "internship_id": "INT017",
+    "company": "PwC India",
+    "role": "Web Developer Intern",
+    "skills_required": "React; JavaScript; HTML; CSS",
+    "mode": "Remote",
+    "city": "Delhi",
+    "stipend": 31000,
+    "deadline": "2027-02-19"
+  },
+  {
+    "internship_id": "INT018",
+    "company": "Hexaware Technologies",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Networking; Linux; Python",
+    "mode": "Hybrid",
+    "city": "Ahmedabad",
+    "stipend": 33000,
+    "deadline": "2026-10-09"
+  },
+  {
+    "internship_id": "INT019",
+    "company": "Mphasis",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; OOP; SQL",
+    "mode": "Onsite",
+    "city": "Bengaluru",
+    "stipend": 34000,
+    "deadline": "2026-10-26"
+  },
+  {
+    "internship_id": "INT020",
+    "company": "Guvi",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Networking; Linux; Python",
+    "mode": "Remote",
+    "city": "Kochi",
+    "stipend": 9000,
+    "deadline": "2026-11-12"
+  },
+  {
+    "internship_id": "INT021",
+    "company": "Cisco India",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; Django; PostgreSQL",
+    "mode": "Remote",
+    "city": "Mysuru",
+    "stipend": 10000,
+    "deadline": "2026-11-29"
+  },
+  {
+    "internship_id": "INT022",
+    "company": "Infosys",
+    "role": "Cloud Computing Intern",
+    "skills_required": "AWS; Linux; Networking",
+    "mode": "Hybrid",
+    "city": "Mumbai",
+    "stipend": 11000,
+    "deadline": "2026-12-16"
+  },
+  {
+    "internship_id": "INT023",
+    "company": "Swiggy",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; OOP; SQL",
+    "mode": "Onsite",
+    "city": "Noida",
+    "stipend": 13000,
+    "deadline": "2027-01-02"
+  },
+  {
+    "internship_id": "INT024",
+    "company": "EY India",
+    "role": "Data Science Intern",
+    "skills_required": "Python; SQL; Machine Learning",
+    "mode": "Remote",
+    "city": "Chennai",
+    "stipend": 17000,
+    "deadline": "2027-01-19"
+  },
+  {
+    "internship_id": "INT025",
+    "company": "AMD India",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; JDBC; Git",
+    "mode": "Hybrid",
+    "city": "Delhi",
+    "stipend": 15000,
+    "deadline": "2027-02-05"
+  },
+  {
+    "internship_id": "INT026",
+    "company": "Cognizant",
+    "role": "Data Science Intern",
+    "skills_required": "Python; SQL; Machine Learning",
+    "mode": "Onsite",
+    "city": "Ahmedabad",
+    "stipend": 0,
+    "deadline": "2027-02-22"
+  },
+  {
+    "internship_id": "INT027",
+    "company": "Chargebee",
+    "role": "Embedded Systems Intern",
+    "skills_required": "C; Arduino; Embedded C",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 18000,
+    "deadline": "2026-10-12"
+  },
+  {
+    "internship_id": "INT028",
+    "company": "Microsoft India",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; Machine Learning; NumPy",
+    "mode": "Remote",
+    "city": "Kochi",
+    "stipend": 23000,
+    "deadline": "2026-10-29"
+  },
+  {
+    "internship_id": "INT029",
+    "company": "Zoho Corporation",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; User Research; UI Design",
+    "mode": "Hybrid",
+    "city": "Mysuru",
+    "stipend": 21000,
+    "deadline": "2026-11-15"
+  },
+  {
+    "internship_id": "INT030",
+    "company": "PhonePe",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; NLP; Machine Learning",
+    "mode": "Onsite",
+    "city": "Mumbai",
+    "stipend": 25000,
+    "deadline": "2026-12-02"
+  },
+  {
+    "internship_id": "INT031",
+    "company": "Matrimony.com",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; Wireframing; Prototyping",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 24000,
+    "deadline": "2026-12-19"
+  },
+  {
+    "internship_id": "INT032",
+    "company": "Oracle India",
+    "role": "Data Analyst Intern",
+    "skills_required": "SQL; Power BI; Excel",
+    "mode": "Hybrid",
+    "city": "Chennai",
+    "stipend": 25000,
+    "deadline": "2027-01-05"
+  },
+  {
+    "internship_id": "INT033",
+    "company": "HCLTech",
+    "role": "QA Automation Intern",
+    "skills_required": "JavaScript; Playwright; API Testing",
+    "mode": "Onsite",
+    "city": "Delhi",
+    "stipend": 27000,
+    "deadline": "2027-01-22"
+  },
+  {
+    "internship_id": "INT034",
+    "company": "Flipkart",
+    "role": "Backend Developer Intern",
+    "skills_required": "C++; Data Structures; Linux",
+    "mode": "Remote",
+    "city": "Ahmedabad",
+    "stipend": 28000,
+    "deadline": "2027-02-08"
+  },
+  {
+    "internship_id": "INT035",
+    "company": "KPMG India",
+    "role": "QA Automation Intern",
+    "skills_required": "JavaScript; Playwright; API Testing",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 29000,
+    "deadline": "2027-02-25"
+  },
+  {
+    "internship_id": "INT036",
+    "company": "Coforge",
+    "role": "Backend Developer Intern",
+    "skills_required": "Python; Django; REST APIs",
+    "mode": "Hybrid",
+    "city": "Kochi",
+    "stipend": 31000,
+    "deadline": "2026-10-15"
+  },
+  {
+    "internship_id": "INT037",
+    "company": "LTIMindtree",
+    "role": "Mobile App Developer Intern",
+    "skills_required": "Java; Android; SQLite",
+    "mode": "Onsite",
+    "city": "Mysuru",
+    "stipend": 32000,
+    "deadline": "2026-11-01"
+  },
+  {
+    "internship_id": "INT038",
+    "company": "Kissflow",
+    "role": "Frontend Developer Intern",
+    "skills_required": "React; JavaScript; CSS",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 33000,
+    "deadline": "2026-11-18"
+  },
+  {
+    "internship_id": "INT039",
+    "company": "Google India",
+    "role": "DevOps Intern",
+    "skills_required": "Linux; Git; Docker",
+    "mode": "Hybrid",
+    "city": "Noida",
+    "stipend": 0,
+    "deadline": "2026-12-05"
+  },
+  {
+    "internship_id": "INT040",
+    "company": "Tata Consultancy Services",
+    "role": "Frontend Developer Intern",
+    "skills_required": "React; JavaScript; CSS",
+    "mode": "Onsite",
+    "city": "Chennai",
+    "stipend": 9000,
+    "deadline": "2026-12-22"
+  },
+  {
+    "internship_id": "INT041",
+    "company": "Razorpay",
+    "role": "DevOps Intern",
+    "skills_required": "Linux; Git; Docker",
+    "mode": "Remote",
+    "city": "Delhi",
+    "stipend": 11000,
+    "deadline": "2027-01-08"
+  },
+  {
+    "internship_id": "INT042",
+    "company": "Deloitte India",
+    "role": "Web Developer Intern",
+    "skills_required": "React; JavaScript; HTML; CSS",
+    "mode": "Remote",
+    "city": "Ahmedabad",
+    "stipend": 12000,
+    "deadline": "2027-01-25"
+  },
+  {
+    "internship_id": "INT043",
+    "company": "NVIDIA India",
+    "role": "Cybersecurity Intern",
+    "skills_required": "OWASP; Web Security; JavaScript",
+    "mode": "Hybrid",
+    "city": "Bengaluru",
+    "stipend": 13000,
+    "deadline": "2027-02-11"
+  },
+  {
+    "internship_id": "INT044",
+    "company": "Tech Mahindra",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; Git; Problem Solving",
+    "mode": "Onsite",
+    "city": "Kochi",
+    "stipend": 15000,
+    "deadline": "2027-02-28"
+  },
+  {
+    "internship_id": "INT045",
+    "company": "Juspay",
+    "role": "Cybersecurity Intern",
+    "skills_required": "OWASP; Web Security; JavaScript",
+    "mode": "Remote",
+    "city": "Mysuru",
+    "stipend": 16000,
+    "deadline": "2026-10-18"
+  },
+  {
+    "internship_id": "INT046",
+    "company": "IBM India",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; Flask; REST APIs",
+    "mode": "Hybrid",
+    "city": "Mumbai",
+    "stipend": 17000,
+    "deadline": "2026-11-04"
+  },
+  {
+    "internship_id": "INT047",
+    "company": "Hexaware Technologies",
+    "role": "Cloud Computing Intern",
+    "skills_required": "Azure; Python; Cloud Fundamentals",
+    "mode": "Onsite",
+    "city": "Noida",
+    "stipend": 19000,
+    "deadline": "2026-11-21"
+  },
+  {
+    "internship_id": "INT048",
+    "company": "Paytm",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; OOP; SQL",
+    "mode": "Remote",
+    "city": "Chennai",
+    "stipend": 20000,
+    "deadline": "2026-12-08"
+  },
+  {
+    "internship_id": "INT049",
+    "company": "Uniphore",
+    "role": "Data Science Intern",
+    "skills_required": "R; Statistics; Data Visualization",
+    "mode": "Remote",
+    "city": "Delhi",
+    "stipend": 25000,
+    "deadline": "2026-12-25"
+  },
+  {
+    "internship_id": "INT050",
+    "company": "Cisco India",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; Data Structures; MySQL",
+    "mode": "Hybrid",
+    "city": "Ahmedabad",
+    "stipend": 23000,
+    "deadline": "2027-01-11"
+  },
+  {
+    "internship_id": "INT051",
+    "company": "Wipro",
+    "role": "Data Science Intern",
+    "skills_required": "R; Statistics; Data Visualization",
+    "mode": "Onsite",
+    "city": "Bengaluru",
+    "stipend": 27000,
+    "deadline": "2027-01-28"
+  },
+  {
+    "internship_id": "INT052",
+    "company": "Zomato",
+    "role": "Embedded Systems Intern",
+    "skills_required": "C++; Linux; IoT",
+    "mode": "Remote",
+    "city": "Kochi",
+    "stipend": 0,
+    "deadline": "2027-02-14"
+  },
+  {
+    "internship_id": "INT053",
+    "company": "EY India",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; NLP; Machine Learning",
+    "mode": "Hybrid",
+    "city": "Mysuru",
+    "stipend": 30000,
+    "deadline": "2026-10-04"
+  },
+  {
+    "internship_id": "INT054",
+    "company": "Persistent Systems",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; User Research; UI Design",
+    "mode": "Onsite",
+    "city": "Mumbai",
+    "stipend": 28000,
+    "deadline": "2026-10-21"
+  },
+  {
+    "internship_id": "INT055",
+    "company": "Accenture India",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; TensorFlow; Deep Learning",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 33000,
+    "deadline": "2026-11-07"
+  },
+  {
+    "internship_id": "INT056",
+    "company": "Chargebee",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; User Research; UI Design",
+    "mode": "Remote",
+    "city": "Chennai",
+    "stipend": 31000,
+    "deadline": "2026-11-24"
+  },
+  {
+    "internship_id": "INT057",
+    "company": "Amazon India",
+    "role": "Data Analyst Intern",
+    "skills_required": "Python; SQL; Excel",
+    "mode": "Hybrid",
+    "city": "Delhi",
+    "stipend": 33000,
+    "deadline": "2026-12-11"
+  },
+  {
+    "internship_id": "INT058",
+    "company": "Freshworks",
+    "role": "QA Automation Intern",
+    "skills_required": "Java; Selenium; TestNG",
+    "mode": "Onsite",
+    "city": "Ahmedabad",
+    "stipend": 34000,
+    "deadline": "2026-12-28"
+  },
+  {
+    "internship_id": "INT059",
+    "company": "PhonePe",
+    "role": "Backend Developer Intern",
+    "skills_required": "Python; Django; REST APIs",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 8000,
+    "deadline": "2027-01-14"
+  },
+  {
+    "internship_id": "INT060",
+    "company": "CaratLane",
+    "role": "QA Automation Intern",
+    "skills_required": "Python; Selenium; PyTest",
+    "mode": "Hybrid",
+    "city": "Kochi",
+    "stipend": 10000,
+    "deadline": "2027-01-31"
+  },
+  {
+    "internship_id": "INT061",
+    "company": "Samsung R&D India",
+    "role": "Backend Developer Intern",
+    "skills_required": "Java; Spring Boot; MySQL",
+    "mode": "Onsite",
+    "city": "Mysuru",
+    "stipend": 11000,
+    "deadline": "2027-02-17"
+  },
+  {
+    "internship_id": "INT062",
+    "company": "HCLTech",
+    "role": "Mobile App Developer Intern",
+    "skills_required": "Kotlin; Android Studio; REST APIs",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 12000,
+    "deadline": "2026-10-07"
+  },
+  {
+    "internship_id": "INT063",
+    "company": "Meesho",
+    "role": "Frontend Developer Intern",
+    "skills_required": "HTML; CSS; TypeScript; React",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 14000,
+    "deadline": "2026-10-24"
+  },
+  {
+    "internship_id": "INT064",
+    "company": "PwC India",
+    "role": "DevOps Intern",
+    "skills_required": "AWS; CI/CD; Jenkins",
+    "mode": "Hybrid",
+    "city": "Chennai",
+    "stipend": 15000,
+    "deadline": "2026-11-10"
+  },
+  {
+    "internship_id": "INT065",
+    "company": "Coforge",
+    "role": "Frontend Developer Intern",
+    "skills_required": "HTML; CSS; TypeScript; React",
+    "mode": "Onsite",
+    "city": "Delhi",
+    "stipend": 0,
+    "deadline": "2026-11-27"
+  },
+  {
+    "internship_id": "INT066",
+    "company": "Mphasis",
+    "role": "DevOps Intern",
+    "skills_required": "Docker; Kubernetes; Python",
+    "mode": "Remote",
+    "city": "Ahmedabad",
+    "stipend": 18000,
+    "deadline": "2026-12-14"
+  },
+  {
+    "internship_id": "INT067",
+    "company": "Guvi",
+    "role": "Web Developer Intern",
+    "skills_required": "HTML; CSS; JavaScript",
+    "mode": "Hybrid",
+    "city": "Bengaluru",
+    "stipend": 19000,
+    "deadline": "2026-12-31"
+  },
+  {
+    "internship_id": "INT068",
+    "company": "Google India",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Ethical Hacking; Linux; TCP/IP",
+    "mode": "Onsite",
+    "city": "Kochi",
+    "stipend": 21000,
+    "deadline": "2027-01-17"
+  },
+  {
+    "internship_id": "INT069",
+    "company": "Infosys",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; Django; PostgreSQL",
+    "mode": "Remote",
+    "city": "Mysuru",
+    "stipend": 22000,
+    "deadline": "2027-02-03"
+  },
+  {
+    "internship_id": "INT070",
+    "company": "Swiggy",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Ethical Hacking; Linux; TCP/IP",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 24000,
+    "deadline": "2027-02-20"
+  },
+  {
+    "internship_id": "INT071",
+    "company": "Deloitte India",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; OOP; SQL",
+    "mode": "Hybrid",
+    "city": "Noida",
+    "stipend": 25000,
+    "deadline": "2026-10-10"
+  },
+  {
+    "internship_id": "INT072",
+    "company": "AMD India",
+    "role": "Cloud Computing Intern",
+    "skills_required": "AWS; Linux; Networking",
+    "mode": "Onsite",
+    "city": "Chennai",
+    "stipend": 26000,
+    "deadline": "2026-10-27"
+  },
+  {
+    "internship_id": "INT073",
+    "company": "Cognizant",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; JDBC; Git",
+    "mode": "Remote",
+    "city": "Delhi",
+    "stipend": 28000,
+    "deadline": "2026-11-13"
+  },
+  {
+    "internship_id": "INT074",
+    "company": "Juspay",
+    "role": "Data Science Intern",
+    "skills_required": "Python; Statistics; Pandas",
+    "mode": "Hybrid",
+    "city": "Ahmedabad",
+    "stipend": 32000,
+    "deadline": "2026-11-30"
+  },
+  {
+    "internship_id": "INT075",
+    "company": "Microsoft India",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; Spring Boot; REST APIs",
+    "mode": "Onsite",
+    "city": "Bengaluru",
+    "stipend": 30000,
+    "deadline": "2026-12-17"
+  },
+  {
+    "internship_id": "INT076",
+    "company": "Zoho Corporation",
+    "role": "Data Science Intern",
+    "skills_required": "Python; Statistics; Pandas",
+    "mode": "Remote",
+    "city": "Kochi",
+    "stipend": 35000,
+    "deadline": "2027-01-03"
+  },
+  {
+    "internship_id": "INT077",
+    "company": "Paytm",
+    "role": "Embedded Systems Intern",
+    "skills_required": "C; C++; Microcontrollers",
+    "mode": "Remote",
+    "city": "Mysuru",
+    "stipend": 33000,
+    "deadline": "2027-01-20"
+  },
+  {
+    "internship_id": "INT078",
+    "company": "Matrimony.com",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; NLP; Machine Learning",
+    "mode": "Hybrid",
+    "city": "Mumbai",
+    "stipend": 0,
+    "deadline": "2027-02-06"
+  },
+  {
+    "internship_id": "INT079",
+    "company": "Oracle India",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; Wireframing; Prototyping",
+    "mode": "Onsite",
+    "city": "Noida",
+    "stipend": 9000,
+    "deadline": "2027-02-23"
+  },
+  {
+    "internship_id": "INT080",
+    "company": "Wipro",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; Scikit-learn; Pandas",
+    "mode": "Remote",
+    "city": "Chennai",
+    "stipend": 13000,
+    "deadline": "2026-10-13"
+  },
+  {
+    "internship_id": "INT081",
+    "company": "Flipkart",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; Wireframing; Prototyping",
+    "mode": "Hybrid",
+    "city": "Delhi",
+    "stipend": 12000,
+    "deadline": "2026-10-30"
+  },
+  {
+    "internship_id": "INT082",
+    "company": "KPMG India",
+    "role": "Data Analyst Intern",
+    "skills_required": "SQL; Tableau; Statistics",
+    "mode": "Onsite",
+    "city": "Ahmedabad",
+    "stipend": 13000,
+    "deadline": "2026-11-16"
+  },
+  {
+    "internship_id": "INT083",
+    "company": "Persistent Systems",
+    "role": "QA Automation Intern",
+    "skills_required": "Python; Selenium; PyTest",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 14000,
+    "deadline": "2026-12-03"
+  },
+  {
+    "internship_id": "INT084",
+    "company": "LTIMindtree",
+    "role": "Backend Developer Intern",
+    "skills_required": "Python; Django; REST APIs",
+    "mode": "Remote",
+    "city": "Kochi",
+    "stipend": 16000,
+    "deadline": "2026-12-20"
+  },
+  {
+    "internship_id": "INT085",
+    "company": "Kissflow",
+    "role": "QA Automation Intern",
+    "skills_required": "JavaScript; Playwright; API Testing",
+    "mode": "Hybrid",
+    "city": "Mysuru",
+    "stipend": 17000,
+    "deadline": "2027-01-06"
+  },
+  {
+    "internship_id": "INT086",
+    "company": "Amazon India",
+    "role": "Backend Developer Intern",
+    "skills_required": "Node.js; Express; SQL",
+    "mode": "Onsite",
+    "city": "Mumbai",
+    "stipend": 19000,
+    "deadline": "2027-01-23"
+  },
+  {
+    "internship_id": "INT087",
+    "company": "Tata Consultancy Services",
+    "role": "Mobile App Developer Intern",
+    "skills_required": "Flutter; Dart; Firebase",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 20000,
+    "deadline": "2027-02-09"
+  },
+  {
+    "internship_id": "INT088",
+    "company": "Razorpay",
+    "role": "Frontend Developer Intern",
+    "skills_required": "JavaScript; Responsive Design; Git",
+    "mode": "Hybrid",
+    "city": "Chennai",
+    "stipend": 21000,
+    "deadline": "2027-02-26"
+  },
+  {
+    "internship_id": "INT089",
+    "company": "CaratLane",
+    "role": "DevOps Intern",
+    "skills_required": "Docker; Kubernetes; Python",
+    "mode": "Onsite",
+    "city": "Delhi",
+    "stipend": 23000,
+    "deadline": "2026-10-16"
+  },
+  {
+    "internship_id": "INT090",
+    "company": "NVIDIA India",
+    "role": "Frontend Developer Intern",
+    "skills_required": "React; JavaScript; CSS",
+    "mode": "Remote",
+    "city": "Ahmedabad",
+    "stipend": 24000,
+    "deadline": "2026-11-02"
+  },
+  {
+    "internship_id": "INT091",
+    "company": "Tech Mahindra",
+    "role": "DevOps Intern",
+    "skills_required": "Linux; Git; Docker",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 0,
+    "deadline": "2026-11-19"
+  },
+  {
+    "internship_id": "INT092",
+    "company": "Meesho",
+    "role": "Web Developer Intern",
+    "skills_required": "HTML; CSS; Bootstrap; JavaScript",
+    "mode": "Hybrid",
+    "city": "Kochi",
+    "stipend": 27000,
+    "deadline": "2026-12-06"
+  },
+  {
+    "internship_id": "INT093",
+    "company": "IBM India",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Networking; Linux; Python",
+    "mode": "Onsite",
+    "city": "Mysuru",
+    "stipend": 28000,
+    "deadline": "2026-12-23"
+  },
+  {
+    "internship_id": "INT094",
+    "company": "Hexaware Technologies",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; Flask; REST APIs",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 30000,
+    "deadline": "2027-01-09"
+  },
+  {
+    "internship_id": "INT095",
+    "company": "Mphasis",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Networking; Linux; Python",
+    "mode": "Hybrid",
+    "city": "Noida",
+    "stipend": 31000,
+    "deadline": "2027-01-26"
+  },
+  {
+    "internship_id": "INT096",
+    "company": "Uniphore",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; OOP; SQL",
+    "mode": "Onsite",
+    "city": "Chennai",
+    "stipend": 32000,
+    "deadline": "2027-02-12"
+  },
+  {
+    "internship_id": "INT097",
+    "company": "Cisco India",
+    "role": "Cloud Computing Intern",
+    "skills_required": "Azure; Python; Cloud Fundamentals",
+    "mode": "Remote",
+    "city": "Delhi",
+    "stipend": 34000,
+    "deadline": "2027-03-01"
+  },
+  {
+    "internship_id": "INT098",
+    "company": "Infosys",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; Data Structures; MySQL",
+    "mode": "Remote",
+    "city": "Ahmedabad",
+    "stipend": 8000,
+    "deadline": "2026-10-19"
+  },
+  {
+    "internship_id": "INT099",
+    "company": "Zomato",
+    "role": "Data Science Intern",
+    "skills_required": "Python; SQL; Machine Learning",
+    "mode": "Hybrid",
+    "city": "Bengaluru",
+    "stipend": 13000,
+    "deadline": "2026-11-05"
+  },
+  {
+    "internship_id": "INT100",
+    "company": "EY India",
+    "role": "Java Developer Intern",
+    "skills_required": "Java; OOP; SQL",
+    "mode": "Onsite",
+    "city": "Kochi",
+    "stipend": 11000,
+    "deadline": "2026-11-22"
+  },
+  {
+    "internship_id": "INT101",
+    "company": "AMD India",
+    "role": "Data Science Intern",
+    "skills_required": "Python; SQL; Machine Learning",
+    "mode": "Remote",
+    "city": "Mysuru",
+    "stipend": 15000,
+    "deadline": "2026-12-09"
+  },
+  {
+    "internship_id": "INT102",
+    "company": "Accenture India",
+    "role": "Embedded Systems Intern",
+    "skills_required": "C++; Linux; IoT",
+    "mode": "Hybrid",
+    "city": "Mumbai",
+    "stipend": 14000,
+    "deadline": "2026-12-26"
+  },
+  {
+    "internship_id": "INT103",
+    "company": "Chargebee",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; TensorFlow; Deep Learning",
+    "mode": "Onsite",
+    "city": "Noida",
+    "stipend": 18000,
+    "deadline": "2027-01-12"
+  },
+  {
+    "internship_id": "INT104",
+    "company": "Microsoft India",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; User Research; UI Design",
+    "mode": "Remote",
+    "city": "Chennai",
+    "stipend": 0,
+    "deadline": "2027-01-29"
+  },
+  {
+    "internship_id": "INT105",
+    "company": "Freshworks",
+    "role": "AI/ML Intern",
+    "skills_required": "Python; Machine Learning; NumPy",
+    "mode": "Remote",
+    "city": "Delhi",
+    "stipend": 21000,
+    "deadline": "2027-02-15"
+  },
+  {
+    "internship_id": "INT106",
+    "company": "PhonePe",
+    "role": "UI/UX Design Intern",
+    "skills_required": "Figma; User Research; UI Design",
+    "mode": "Hybrid",
+    "city": "Ahmedabad",
+    "stipend": 19000,
+    "deadline": "2026-10-05"
+  },
+  {
+    "internship_id": "INT107",
+    "company": "Matrimony.com",
+    "role": "Data Analyst Intern",
+    "skills_required": "Python; Pandas; NumPy; Matplotlib",
+    "mode": "Onsite",
+    "city": "Bengaluru",
+    "stipend": 21000,
+    "deadline": "2026-10-22"
+  },
+  {
+    "internship_id": "INT108",
+    "company": "Samsung R&D India",
+    "role": "QA Automation Intern",
+    "skills_required": "Java; Selenium; TestNG",
+    "mode": "Remote",
+    "city": "Kochi",
+    "stipend": 22000,
+    "deadline": "2026-11-08"
+  },
+  {
+    "internship_id": "INT109",
+    "company": "HCLTech",
+    "role": "Backend Developer Intern",
+    "skills_required": "Java; Spring Boot; MySQL",
+    "mode": "Hybrid",
+    "city": "Mysuru",
+    "stipend": 23000,
+    "deadline": "2026-11-25"
+  },
+  {
+    "internship_id": "INT110",
+    "company": "Flipkart",
+    "role": "QA Automation Intern",
+    "skills_required": "Java; Selenium; TestNG",
+    "mode": "Onsite",
+    "city": "Mumbai",
+    "stipend": 25000,
+    "deadline": "2026-12-12"
+  },
+  {
+    "internship_id": "INT111",
+    "company": "PwC India",
+    "role": "Backend Developer Intern",
+    "skills_required": "C++; Data Structures; Linux",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 26000,
+    "deadline": "2026-12-29"
+  },
+  {
+    "internship_id": "INT112",
+    "company": "Coforge",
+    "role": "Mobile App Developer Intern",
+    "skills_required": "Java; Android; SQLite",
+    "mode": "Remote",
+    "city": "Chennai",
+    "stipend": 27000,
+    "deadline": "2027-01-15"
+  },
+  {
+    "internship_id": "INT113",
+    "company": "LTIMindtree",
+    "role": "Frontend Developer Intern",
+    "skills_required": "React; JavaScript; CSS",
+    "mode": "Hybrid",
+    "city": "Delhi",
+    "stipend": 29000,
+    "deadline": "2027-02-01"
+  },
+  {
+    "internship_id": "INT114",
+    "company": "Guvi",
+    "role": "DevOps Intern",
+    "skills_required": "AWS; CI/CD; Jenkins",
+    "mode": "Onsite",
+    "city": "Ahmedabad",
+    "stipend": 30000,
+    "deadline": "2027-02-18"
+  },
+  {
+    "internship_id": "INT115",
+    "company": "Google India",
+    "role": "Frontend Developer Intern",
+    "skills_required": "HTML; CSS; TypeScript; React",
+    "mode": "Remote",
+    "city": "Bengaluru",
+    "stipend": 32000,
+    "deadline": "2026-10-08"
+  },
+  {
+    "internship_id": "INT116",
+    "company": "Tata Consultancy Services",
+    "role": "DevOps Intern",
+    "skills_required": "AWS; CI/CD; Jenkins",
+    "mode": "Hybrid",
+    "city": "Kochi",
+    "stipend": 33000,
+    "deadline": "2026-10-25"
+  },
+  {
+    "internship_id": "INT117",
+    "company": "Swiggy",
+    "role": "Web Developer Intern",
+    "skills_required": "Node.js; Express; MongoDB",
+    "mode": "Onsite",
+    "city": "Mysuru",
+    "stipend": 0,
+    "deadline": "2026-11-11"
+  },
+  {
+    "internship_id": "INT118",
+    "company": "Deloitte India",
+    "role": "Cybersecurity Intern",
+    "skills_required": "OWASP; Web Security; JavaScript",
+    "mode": "Remote",
+    "city": "Mumbai",
+    "stipend": 9000,
+    "deadline": "2026-11-28"
+  },
+  {
+    "internship_id": "INT119",
+    "company": "NVIDIA India",
+    "role": "Python Developer Intern",
+    "skills_required": "Python; OOP; SQL",
+    "mode": "Remote",
+    "city": "Noida",
+    "stipend": 10000,
+    "deadline": "2026-12-15"
+  },
+  {
+    "internship_id": "INT120",
+    "company": "Cognizant",
+    "role": "Cybersecurity Intern",
+    "skills_required": "Ethical Hacking; Linux; TCP/IP",
+    "mode": "Hybrid",
+    "city": "Chennai",
+    "stipend": 11000,
+    "deadline": "2027-01-01"
+  }
+]

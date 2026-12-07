@@ -1,0 +1,121 @@
+internship_id,company,role,skills_required,mode,city,stipend,deadline
+INT001,Paytm,Data Science Intern,Python; Statistics; Pandas,Hybrid,Delhi,12000,2026-10-20
+INT002,Uniphore,Embedded Systems Intern,C; C++; Microcontrollers,Onsite,Ahmedabad,11000,2026-11-06
+INT003,Oracle India,AI/ML Intern,Python; Scikit-learn; Pandas,Remote,Bengaluru,15000,2026-11-23
+INT004,Wipro,UI/UX Design Intern,Figma; Wireframing; Prototyping,Hybrid,Kochi,14000,2026-12-10
+INT005,Zomato,AI/ML Intern,Python; NLP; Machine Learning,Onsite,Mysuru,18000,2026-12-27
+INT006,KPMG India,UI/UX Design Intern,Figma; User Research; UI Design,Remote,Mumbai,16000,2027-01-13
+INT007,Persistent Systems,Data Analyst Intern,Python; Pandas; NumPy; Matplotlib,Remote,Noida,18000,2027-01-30
+INT008,Accenture India,QA Automation Intern,Python; Selenium; PyTest,Hybrid,Chennai,19000,2027-02-16
+INT009,Kissflow,Backend Developer Intern,Node.js; Express; SQL,Onsite,Delhi,20000,2026-10-06
+INT010,Amazon India,QA Automation Intern,Python; Selenium; PyTest,Remote,Ahmedabad,22000,2026-10-23
+INT011,Freshworks,Backend Developer Intern,Python; Django; REST APIs,Hybrid,Bengaluru,23000,2026-11-09
+INT012,Razorpay,Mobile App Developer Intern,Flutter; Dart; Firebase,Onsite,Kochi,25000,2026-11-26
+INT013,CaratLane,Frontend Developer Intern,JavaScript; Responsive Design; Git,Remote,Mysuru,0,2026-12-13
+INT014,Samsung R&D India,DevOps Intern,Docker; Kubernetes; Python,Remote,Mumbai,27000,2026-12-30
+INT015,Tech Mahindra,Frontend Developer Intern,JavaScript; Responsive Design; Git,Hybrid,Noida,29000,2027-01-16
+INT016,Meesho,DevOps Intern,Docker; Kubernetes; Python,Onsite,Chennai,30000,2027-02-02
+INT017,PwC India,Web Developer Intern,React; JavaScript; HTML; CSS,Remote,Delhi,31000,2027-02-19
+INT018,Hexaware Technologies,Cybersecurity Intern,Networking; Linux; Python,Hybrid,Ahmedabad,33000,2026-10-09
+INT019,Mphasis,Python Developer Intern,Python; OOP; SQL,Onsite,Bengaluru,34000,2026-10-26
+INT020,Guvi,Cybersecurity Intern,Networking; Linux; Python,Remote,Kochi,9000,2026-11-12
+INT021,Cisco India,Python Developer Intern,Python; Django; PostgreSQL,Remote,Mysuru,10000,2026-11-29
+INT022,Infosys,Cloud Computing Intern,AWS; Linux; Networking,Hybrid,Mumbai,11000,2026-12-16
+INT023,Swiggy,Java Developer Intern,Java; OOP; SQL,Onsite,Noida,13000,2027-01-02
+INT024,EY India,Data Science Intern,Python; SQL; Machine Learning,Remote,Chennai,17000,2027-01-19
+INT025,AMD India,Java Developer Intern,Java; JDBC; Git,Hybrid,Delhi,15000,2027-02-05
+INT026,Cognizant,Data Science Intern,Python; SQL; Machine Learning,Onsite,Ahmedabad,0,2027-02-22
+INT027,Chargebee,Embedded Systems Intern,C; Arduino; Embedded C,Remote,Bengaluru,18000,2026-10-12
+INT028,Microsoft India,AI/ML Intern,Python; Machine Learning; NumPy,Remote,Kochi,23000,2026-10-29
+INT029,Zoho Corporation,UI/UX Design Intern,Figma; User Research; UI Design,Hybrid,Mysuru,21000,2026-11-15
+INT030,PhonePe,AI/ML Intern,Python; NLP; Machine Learning,Onsite,Mumbai,25000,2026-12-02
+INT031,Matrimony.com,UI/UX Design Intern,Figma; Wireframing; Prototyping,Remote,Noida,24000,2026-12-19
+INT032,Oracle India,Data Analyst Intern,SQL; Power BI; Excel,Hybrid,Chennai,25000,2027-01-05
+INT033,HCLTech,QA Automation Intern,JavaScript; Playwright; API Testing,Onsite,Delhi,27000,2027-01-22
+INT034,Flipkart,Backend Developer Intern,C++; Data Structures; Linux,Remote,Ahmedabad,28000,2027-02-08
+INT035,KPMG India,QA Automation Intern,JavaScript; Playwright; API Testing,Remote,Bengaluru,29000,2027-02-25
+INT036,Coforge,Backend Developer Intern,Python; Django; REST APIs,Hybrid,Kochi,31000,2026-10-15
+INT037,LTIMindtree,Mobile App Developer Intern,Java; Android; SQLite,Onsite,Mysuru,32000,2026-11-01
+INT038,Kissflow,Frontend Developer Intern,React; JavaScript; CSS,Remote,Mumbai,33000,2026-11-18
+INT039,Google India,DevOps Intern,Linux; Git; Docker,Hybrid,Noida,0,2026-12-05
+INT040,Tata Consultancy Services,Frontend Developer Intern,React; JavaScript; CSS,Onsite,Chennai,9000,2026-12-22
+INT041,Razorpay,DevOps Intern,Linux; Git; Docker,Remote,Delhi,11000,2027-01-08
+INT042,Deloitte India,Web Developer Intern,React; JavaScript; HTML; CSS,Remote,Ahmedabad,12000,2027-01-25
+INT043,NVIDIA India,Cybersecurity Intern,OWASP; Web Security; JavaScript,Hybrid,Bengaluru,13000,2027-02-11
+INT044,Tech Mahindra,Python Developer Intern,Python; Git; Problem Solving,Onsite,Kochi,15000,2027-02-28
+INT045,Juspay,Cybersecurity Intern,OWASP; Web Security; JavaScript,Remote,Mysuru,16000,2026-10-18
+INT046,IBM India,Python Developer Intern,Python; Flask; REST APIs,Hybrid,Mumbai,17000,2026-11-04
+INT047,Hexaware Technologies,Cloud Computing Intern,Azure; Python; Cloud Fundamentals,Onsite,Noida,19000,2026-11-21
+INT048,Paytm,Java Developer Intern,Java; OOP; SQL,Remote,Chennai,20000,2026-12-08
+INT049,Uniphore,Data Science Intern,R; Statistics; Data Visualization,Remote,Delhi,25000,2026-12-25
+INT050,Cisco India,Java Developer Intern,Java; Data Structures; MySQL,Hybrid,Ahmedabad,23000,2027-01-11
+INT051,Wipro,Data Science Intern,R; Statistics; Data Visualization,Onsite,Bengaluru,27000,2027-01-28
+INT052,Zomato,Embedded Systems Intern,C++; Linux; IoT,Remote,Kochi,0,2027-02-14
+INT053,EY India,AI/ML Intern,Python; NLP; Machine Learning,Hybrid,Mysuru,30000,2026-10-04
+INT054,Persistent Systems,UI/UX Design Intern,Figma; User Research; UI Design,Onsite,Mumbai,28000,2026-10-21
+INT055,Accenture India,AI/ML Intern,Python; TensorFlow; Deep Learning,Remote,Noida,33000,2026-11-07
+INT056,Chargebee,UI/UX Design Intern,Figma; User Research; UI Design,Remote,Chennai,31000,2026-11-24
+INT057,Amazon India,Data Analyst Intern,Python; SQL; Excel,Hybrid,Delhi,33000,2026-12-11
+INT058,Freshworks,QA Automation Intern,Java; Selenium; TestNG,Onsite,Ahmedabad,34000,2026-12-28
+INT059,PhonePe,Backend Developer Intern,Python; Django; REST APIs,Remote,Bengaluru,8000,2027-01-14
+INT060,CaratLane,QA Automation Intern,Python; Selenium; PyTest,Hybrid,Kochi,10000,2027-01-31
+INT061,Samsung R&D India,Backend Developer Intern,Java; Spring Boot; MySQL,Onsite,Mysuru,11000,2027-02-17
+INT062,HCLTech,Mobile App Developer Intern,Kotlin; Android Studio; REST APIs,Remote,Mumbai,12000,2026-10-07
+INT063,Meesho,Frontend Developer Intern,HTML; CSS; TypeScript; React,Remote,Noida,14000,2026-10-24
+INT064,PwC India,DevOps Intern,AWS; CI/CD; Jenkins,Hybrid,Chennai,15000,2026-11-10
+INT065,Coforge,Frontend Developer Intern,HTML; CSS; TypeScript; React,Onsite,Delhi,0,2026-11-27
+INT066,Mphasis,DevOps Intern,Docker; Kubernetes; Python,Remote,Ahmedabad,18000,2026-12-14
+INT067,Guvi,Web Developer Intern,HTML; CSS; JavaScript,Hybrid,Bengaluru,19000,2026-12-31
+INT068,Google India,Cybersecurity Intern,Ethical Hacking; Linux; TCP/IP,Onsite,Kochi,21000,2027-01-17
+INT069,Infosys,Python Developer Intern,Python; Django; PostgreSQL,Remote,Mysuru,22000,2027-02-03
+INT070,Swiggy,Cybersecurity Intern,Ethical Hacking; Linux; TCP/IP,Remote,Mumbai,24000,2027-02-20
+INT071,Deloitte India,Python Developer Intern,Python; OOP; SQL,Hybrid,Noida,25000,2026-10-10
+INT072,AMD India,Cloud Computing Intern,AWS; Linux; Networking,Onsite,Chennai,26000,2026-10-27
+INT073,Cognizant,Java Developer Intern,Java; JDBC; Git,Remote,Delhi,28000,2026-11-13
+INT074,Juspay,Data Science Intern,Python; Statistics; Pandas,Hybrid,Ahmedabad,32000,2026-11-30
+INT075,Microsoft India,Java Developer Intern,Java; Spring Boot; REST APIs,Onsite,Bengaluru,30000,2026-12-17
+INT076,Zoho Corporation,Data Science Intern,Python; Statistics; Pandas,Remote,Kochi,35000,2027-01-03
+INT077,Paytm,Embedded Systems Intern,C; C++; Microcontrollers,Remote,Mysuru,33000,2027-01-20
+INT078,Matrimony.com,AI/ML Intern,Python; NLP; Machine Learning,Hybrid,Mumbai,0,2027-02-06
+INT079,Oracle India,UI/UX Design Intern,Figma; Wireframing; Prototyping,Onsite,Noida,9000,2027-02-23
+INT080,Wipro,AI/ML Intern,Python; Scikit-learn; Pandas,Remote,Chennai,13000,2026-10-13
+INT081,Flipkart,UI/UX Design Intern,Figma; Wireframing; Prototyping,Hybrid,Delhi,12000,2026-10-30
+INT082,KPMG India,Data Analyst Intern,SQL; Tableau; Statistics,Onsite,Ahmedabad,13000,2026-11-16
+INT083,Persistent Systems,QA Automation Intern,Python; Selenium; PyTest,Remote,Bengaluru,14000,2026-12-03
+INT084,LTIMindtree,Backend Developer Intern,Python; Django; REST APIs,Remote,Kochi,16000,2026-12-20
+INT085,Kissflow,QA Automation Intern,JavaScript; Playwright; API Testing,Hybrid,Mysuru,17000,2027-01-06
+INT086,Amazon India,Backend Developer Intern,Node.js; Express; SQL,Onsite,Mumbai,19000,2027-01-23
+INT087,Tata Consultancy Services,Mobile App Developer Intern,Flutter; Dart; Firebase,Remote,Noida,20000,2027-02-09
+INT088,Razorpay,Frontend Developer Intern,JavaScript; Responsive Design; Git,Hybrid,Chennai,21000,2027-02-26
+INT089,CaratLane,DevOps Intern,Docker; Kubernetes; Python,Onsite,Delhi,23000,2026-10-16
+INT090,NVIDIA India,Frontend Developer Intern,React; JavaScript; CSS,Remote,Ahmedabad,24000,2026-11-02
+INT091,Tech Mahindra,DevOps Intern,Linux; Git; Docker,Remote,Bengaluru,0,2026-11-19
+INT092,Meesho,Web Developer Intern,HTML; CSS; Bootstrap; JavaScript,Hybrid,Kochi,27000,2026-12-06
+INT093,IBM India,Cybersecurity Intern,Networking; Linux; Python,Onsite,Mysuru,28000,2026-12-23
+INT094,Hexaware Technologies,Python Developer Intern,Python; Flask; REST APIs,Remote,Mumbai,30000,2027-01-09
+INT095,Mphasis,Cybersecurity Intern,Networking; Linux; Python,Hybrid,Noida,31000,2027-01-26
+INT096,Uniphore,Python Developer Intern,Python; OOP; SQL,Onsite,Chennai,32000,2027-02-12
+INT097,Cisco India,Cloud Computing Intern,Azure; Python; Cloud Fundamentals,Remote,Delhi,34000,2027-03-01
+INT098,Infosys,Java Developer Intern,Java; Data Structures; MySQL,Remote,Ahmedabad,8000,2026-10-19
+INT099,Zomato,Data Science Intern,Python; SQL; Machine Learning,Hybrid,Bengaluru,13000,2026-11-05
+INT100,EY India,Java Developer Intern,Java; OOP; SQL,Onsite,Kochi,11000,2026-11-22
+INT101,AMD India,Data Science Intern,Python; SQL; Machine Learning,Remote,Mysuru,15000,2026-12-09
+INT102,Accenture India,Embedded Systems Intern,C++; Linux; IoT,Hybrid,Mumbai,14000,2026-12-26
+INT103,Chargebee,AI/ML Intern,Python; TensorFlow; Deep Learning,Onsite,Noida,18000,2027-01-12
+INT104,Microsoft India,UI/UX Design Intern,Figma; User Research; UI Design,Remote,Chennai,0,2027-01-29
+INT105,Freshworks,AI/ML Intern,Python; Machine Learning; NumPy,Remote,Delhi,21000,2027-02-15
+INT106,PhonePe,UI/UX Design Intern,Figma; User Research; UI Design,Hybrid,Ahmedabad,19000,2026-10-05
+INT107,Matrimony.com,Data Analyst Intern,Python; Pandas; NumPy; Matplotlib,Onsite,Bengaluru,21000,2026-10-22
+INT108,Samsung R&D India,QA Automation Intern,Java; Selenium; TestNG,Remote,Kochi,22000,2026-11-08
+INT109,HCLTech,Backend Developer Intern,Java; Spring Boot; MySQL,Hybrid,Mysuru,23000,2026-11-25
+INT110,Flipkart,QA Automation Intern,Java; Selenium; TestNG,Onsite,Mumbai,25000,2026-12-12
+INT111,PwC India,Backend Developer Intern,C++; Data Structures; Linux,Remote,Noida,26000,2026-12-29
+INT112,Coforge,Mobile App Developer Intern,Java; Android; SQLite,Remote,Chennai,27000,2027-01-15
+INT113,LTIMindtree,Frontend Developer Intern,React; JavaScript; CSS,Hybrid,Delhi,29000,2027-02-01
+INT114,Guvi,DevOps Intern,AWS; CI/CD; Jenkins,Onsite,Ahmedabad,30000,2027-02-18
+INT115,Google India,Frontend Developer Intern,HTML; CSS; TypeScript; React,Remote,Bengaluru,32000,2026-10-08
+INT116,Tata Consultancy Services,DevOps Intern,AWS; CI/CD; Jenkins,Hybrid,Kochi,33000,2026-10-25
+INT117,Swiggy,Web Developer Intern,Node.js; Express; MongoDB,Onsite,Mysuru,0,2026-11-11
+INT118,Deloitte India,Cybersecurity Intern,OWASP; Web Security; JavaScript,Remote,Mumbai,9000,2026-11-28
+INT119,NVIDIA India,Python Developer Intern,Python; OOP; SQL,Remote,Noida,10000,2026-12-15
+INT120,Cognizant,Cybersecurity Intern,Ethical Hacking; Linux; TCP/IP,Hybrid,Chennai,11000,2027-01-01
