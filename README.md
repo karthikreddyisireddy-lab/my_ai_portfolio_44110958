@@ -1,7 +1,7 @@
 # My AI Portfolio
 
 **Name:** Isireddy Karthik Reddy
-**Course:** [your degree, branch and year]
+**Course:** Full Stack Development (FSD)
 **Training:** SIST Phase 3 Technical Training
 
 ## Skills
